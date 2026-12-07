@@ -11,8 +11,7 @@ export default async function Home() {
         <span aria-hidden className="sparkle absolute left-2 top-6 text-3xl text-rose">✦</span>
         <h1 className="font-display text-5xl md:text-6xl font-bold leading-tight max-w-3xl">Create Dreamy AI Videos With ichigo.pii ✨</h1>
         <p className="mt-5 text-lg max-w-prose">Learn the prompts, tools, and creative techniques behind aesthetic AI videos. Tap a video to get its prompt or the full tutorial.</p>
-        <img src="/banner.png" alt="ichigo.pii: dreamy AI video prompts and tutorials"   alt="ichigo.pii: dreamy AI video prompts and tutorials"
-  className="mx-auto mt-4 h-auto w-full max-w-md rounded-[2rem] border-2 border-rose/20" />
+        <img src="/banner.png" alt="ichigo.pii: dreamy AI video prompts and tutorials" className="mx-auto mt-4 h-auto w-full max-w-md rounded-[2rem] border-2 border-rose/20" />
       </section>
       <section id="videos" className="max-w-6xl mx-auto space-y-14 px-6">
         {categories.map((c) => {
