@@ -6,7 +6,7 @@ import { logout } from "@/app/actions/auth";
 import { getIsAdmin } from "@/lib/admin";
 
 export const metadata: Metadata = {
-  title: "Pixelicious – AI video prompts & tutorials",
+  title: "ichigo.pii – AI video prompts & tutorials",
   description: "Learn the prompts, tools and techniques behind aesthetic AI videos.",
 };
 
@@ -21,7 +21,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <header className="max-w-6xl mx-auto px-4 pt-4">
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-full border-2 border-rose/20 bg-white px-5 py-3">
             <Link href="/" className="font-display text-2xl font-bold text-rose">
-              Pixelicious<span aria-hidden className="sparkle ml-1 inline-block">✦</span>
+              ichigo.pii<span aria-hidden className="sparkle ml-1 inline-block">✦</span>
             </Link>
             <nav aria-label="Main" className="flex flex-wrap items-center gap-1 text-sm font-bold">
               <Link href="/" className={link}>Home</Link>
@@ -44,7 +44,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <main>{children}</main>
         <footer className="mt-24 px-6 py-10 text-center text-sm">
           <p aria-hidden className="mb-2 text-rose">♡ ✦ ♡</p>
-          © Pixelicious · <Link href="/about">About</Link> · <Link href="/faq">FAQ</Link> · <Link href="/contact">Contact</Link> · <Link href="/refunds">Refunds</Link> · <Link href="/privacy">Privacy</Link> · <Link href="/terms">Terms</Link>
+          © ichigo.pii · <Link href="/about">About</Link> · <Link href="/faq">FAQ</Link> · <Link href="/contact">Contact</Link> · <Link href="/refunds">Refunds</Link> · <Link href="/privacy">Privacy</Link> · <Link href="/terms">Terms</Link>
         </footer>
       </body>
     </html>

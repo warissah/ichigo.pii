@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import InfoPage from "@/components/InfoPage";
 
-export const metadata: Metadata = { title: "Contact – Pixelicious" };
+export const metadata: Metadata = { title: "Contact – ichigo.pii" };
 
 export default function Contact() {
   const email = process.env.CONTACT_EMAIL; // set in .env.local / Vercel settings

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import InfoPage from "@/components/InfoPage";
 
-export const metadata: Metadata = { title: "FAQ – Pixelicious" };
+export const metadata: Metadata = { title: "FAQ – ichigo.pii" };
 
 const faqs = [
   ["What's the difference between a Single Prompt and a Complete Tutorial?", "A Single Prompt gives you the exact prompt for that video as a PDF download. The Whole Tutorial gives you two PDFs: the prompt, and the full step-by-step instructions."],

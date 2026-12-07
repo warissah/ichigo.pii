@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import InfoPage from "@/components/InfoPage";
 
-export const metadata: Metadata = { title: "Privacy Policy – Pixelicious" };
+export const metadata: Metadata = { title: "Privacy Policy – ichigo.pii" };
 
 export default function Privacy() {
   return (
